@@ -1,0 +1,32 @@
+/*
+  GamePad Viewer – DualSense PS5 / Israel-inspired color edit
+  Use this file as an EDIT CSS overlay on top of the built-in PS5 skin.
+  Palette: white + blue, with a Star of David accent.
+*/
+
+.edit {
+  position: relative !important;
+  filter: hue-rotate(190deg) saturate(1.25) !important;
+}
+
+/* Decorative Star of David accent, centered over the controller */
+.edit::after {
+  content: "✡";
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  color: #1769e8;
+  font-family: Arial, sans-serif;
+  font-size: clamp(18px, 5vw, 42px);
+  line-height: 1;
+  font-weight: 700;
+  text-shadow:
+    0 0 1px #ffffff,
+    1px 1px 0 #ffffff,
+    -1px -1px 0 #ffffff,
+    1px -1px 0 #ffffff,
+    -1px 1px 0 #ffffff;
+  pointer-events: none;
+  z-index: 9999;
+}
